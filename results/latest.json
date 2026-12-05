@@ -1,84 +1,84 @@
 {
-  "at": "2026-12-04T03:10:37.562Z",
+  "at": "2026-12-05T10:41:11.053Z",
   "results": [
     {
       "provider": "openrouter",
       "model": "~recursive/flint-latest:free",
       "ok": false,
-      "ms": 46,
+      "ms": 86,
       "error": "HTTP 401"
     },
     {
       "provider": "openrouter",
       "model": "recursive/flint-v1.1:free",
       "ok": false,
-      "ms": 31,
+      "ms": 60,
       "error": "HTTP 401"
     },
     {
       "provider": "openrouter",
       "model": "scaledown/toolcall:free",
       "ok": false,
-      "ms": 30,
+      "ms": 17,
       "error": "HTTP 401"
     },
     {
       "provider": "openrouter",
       "model": "baidu/ernie-5.5-flash-preview:free",
       "ok": false,
-      "ms": 34,
+      "ms": 25,
       "error": "HTTP 401"
     },
     {
       "provider": "openrouter",
       "model": "liquid/lfm-3-1.7b:free",
       "ok": false,
-      "ms": 37,
+      "ms": 16,
       "error": "HTTP 401"
     },
     {
       "provider": "openrouter",
       "model": "particle-ai/particle-1:free",
       "ok": false,
-      "ms": 24,
+      "ms": 21,
       "error": "HTTP 401"
     },
     {
       "provider": "gemini",
       "model": "gemini-3-flash-preview",
       "ok": false,
-      "ms": 757,
+      "ms": 1303,
       "error": "empty reply"
     },
     {
       "provider": "gemini",
       "model": "gemini-3.1-flash-lite",
       "ok": true,
-      "ms": 442
+      "ms": 820
     },
     {
       "provider": "mistral",
       "model": "ministral-8b-latest",
       "ok": true,
-      "ms": 315
+      "ms": 398
     },
     {
       "provider": "mistral",
       "model": "ministral-3b-latest",
       "ok": true,
-      "ms": 381
+      "ms": 328
     },
     {
       "provider": "mistral",
       "model": "codestral-2508",
       "ok": true,
-      "ms": 263
+      "ms": 626
     },
     {
       "provider": "cloudflare",
       "model": "@cf/openai/gpt-oss-120b",
       "ok": false,
-      "ms": 40,
+      "ms": 49,
       "error": "HTTP 401"
     },
     {
@@ -92,45 +92,50 @@
       "provider": "cloudflare",
       "model": "@cf/qwen/qwen2.5-coder-32b-instruct",
       "ok": false,
-      "ms": 24,
+      "ms": 23,
       "error": "HTTP 401"
     },
     {
       "provider": "nvidia",
       "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
       "ok": false,
-      "ms": 138,
+      "ms": 98,
       "error": "HTTP 403"
     },
     {
       "provider": "onomeo",
       "model": "deepseek-v4-flash",
-      "ok": true,
-      "ms": 1021
+      "ok": false,
+      "ms": 67,
+      "error": "HTTP 400"
     },
     {
       "provider": "onomeo",
       "model": "glm-5.2",
-      "ok": true,
-      "ms": 4725
+      "ok": false,
+      "ms": 86,
+      "error": "HTTP 400"
     },
     {
       "provider": "onomeo",
       "model": "gemini-3.1-flash-lite",
-      "ok": true,
-      "ms": 2328
+      "ok": false,
+      "ms": 72,
+      "error": "HTTP 400"
     },
     {
       "provider": "onomeo",
       "model": "codestral-latest",
-      "ok": true,
-      "ms": 4730
+      "ok": false,
+      "ms": 74,
+      "error": "HTTP 400"
     },
     {
       "provider": "onomeo",
       "model": "gpt-oss-20b",
-      "ok": true,
-      "ms": 1950
+      "ok": false,
+      "ms": 71,
+      "error": "HTTP 400"
     }
   ]
 }
