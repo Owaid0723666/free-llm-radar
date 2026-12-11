@@ -258,11 +258,6 @@
   ],
   "gemini/gemini-3-flash-preview": [
     {
-      "d": "2026-11-26",
-      "ok": false,
-      "ms": 753
-    },
-    {
       "d": "2026-11-27",
       "ok": false,
       "ms": 923
@@ -326,14 +321,14 @@
       "d": "2026-12-10",
       "ok": false,
       "ms": 828
+    },
+    {
+      "d": "2026-12-11",
+      "ok": false,
+      "ms": 749
     }
   ],
   "gemini/gemini-3.1-flash-lite": [
-    {
-      "d": "2026-11-26",
-      "ok": true,
-      "ms": 1223
-    },
     {
       "d": "2026-11-27",
       "ok": true,
@@ -398,14 +393,14 @@
       "d": "2026-12-10",
       "ok": false,
       "ms": 2995
+    },
+    {
+      "d": "2026-12-11",
+      "ok": true,
+      "ms": 3605
     }
   ],
   "mistral/ministral-8b-latest": [
-    {
-      "d": "2026-11-26",
-      "ok": false,
-      "ms": 179
-    },
     {
       "d": "2026-11-27",
       "ok": false,
@@ -470,14 +465,14 @@
       "d": "2026-12-10",
       "ok": true,
       "ms": 326
+    },
+    {
+      "d": "2026-12-11",
+      "ok": true,
+      "ms": 312
     }
   ],
   "mistral/ministral-3b-latest": [
-    {
-      "d": "2026-11-26",
-      "ok": false,
-      "ms": 175
-    },
     {
       "d": "2026-11-27",
       "ok": false,
@@ -542,14 +537,14 @@
       "d": "2026-12-10",
       "ok": true,
       "ms": 324
+    },
+    {
+      "d": "2026-12-11",
+      "ok": true,
+      "ms": 328
     }
   ],
   "mistral/codestral-2508": [
-    {
-      "d": "2026-11-26",
-      "ok": false,
-      "ms": 178
-    },
     {
       "d": "2026-11-27",
       "ok": false,
@@ -614,14 +609,14 @@
       "d": "2026-12-10",
       "ok": true,
       "ms": 296
+    },
+    {
+      "d": "2026-12-11",
+      "ok": true,
+      "ms": 433
     }
   ],
   "cloudflare/@cf/openai/gpt-oss-120b": [
-    {
-      "d": "2026-11-26",
-      "ok": false,
-      "ms": 52
-    },
     {
       "d": "2026-11-27",
       "ok": false,
@@ -686,14 +681,14 @@
       "d": "2026-12-10",
       "ok": false,
       "ms": 127
+    },
+    {
+      "d": "2026-12-11",
+      "ok": false,
+      "ms": 59
     }
   ],
   "cloudflare/@cf/meta/llama-4-scout-17b-16e-instruct": [
-    {
-      "d": "2026-11-26",
-      "ok": false,
-      "ms": 20
-    },
     {
       "d": "2026-11-27",
       "ok": false,
@@ -758,14 +753,14 @@
       "d": "2026-12-10",
       "ok": false,
       "ms": 37
+    },
+    {
+      "d": "2026-12-11",
+      "ok": false,
+      "ms": 33
     }
   ],
   "cloudflare/@cf/qwen/qwen2.5-coder-32b-instruct": [
-    {
-      "d": "2026-11-26",
-      "ok": false,
-      "ms": 20
-    },
     {
       "d": "2026-11-27",
       "ok": false,
@@ -830,6 +825,11 @@
       "d": "2026-12-10",
       "ok": false,
       "ms": 37
+    },
+    {
+      "d": "2026-12-11",
+      "ok": false,
+      "ms": 29
     }
   ],
   "nvidia/nvidia/nemotron-3-super-120b-a12b": [
@@ -906,11 +906,6 @@
   ],
   "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b": [
     {
-      "d": "2026-11-26",
-      "ok": false,
-      "ms": 99
-    },
-    {
       "d": "2026-11-27",
       "ok": false,
       "ms": 72
@@ -974,6 +969,11 @@
       "d": "2026-12-10",
       "ok": false,
       "ms": 158
+    },
+    {
+      "d": "2026-12-11",
+      "ok": false,
+      "ms": 175
     }
   ],
   "nvidia/mistralai/mistral-nemotron": [
@@ -1087,11 +1087,6 @@
   ],
   "onomeo/deepseek-v4-flash": [
     {
-      "d": "2026-11-26",
-      "ok": true,
-      "ms": 942
-    },
-    {
       "d": "2026-11-27",
       "ok": true,
       "ms": 1044
@@ -1155,6 +1150,11 @@
       "d": "2026-12-10",
       "ok": false,
       "ms": 241
+    },
+    {
+      "d": "2026-12-11",
+      "ok": false,
+      "ms": 155
     }
   ],
   "onomeo/ministral-8b-latest": [
@@ -1248,11 +1248,6 @@
   ],
   "onomeo/gemini-3.1-flash-lite": [
     {
-      "d": "2026-11-26",
-      "ok": false,
-      "ms": 111
-    },
-    {
       "d": "2026-11-27",
       "ok": true,
       "ms": 13111
@@ -1316,6 +1311,11 @@
       "d": "2026-12-10",
       "ok": false,
       "ms": 127
+    },
+    {
+      "d": "2026-12-11",
+      "ok": false,
+      "ms": 129
     }
   ],
   "onomeo/nvidia/nemotron-3-super-120b-a12b": [
@@ -1392,11 +1392,6 @@
   ],
   "onomeo/codestral-latest": [
     {
-      "d": "2026-11-26",
-      "ok": false,
-      "ms": 229
-    },
-    {
       "d": "2026-11-27",
       "ok": true,
       "ms": 4699
@@ -1460,6 +1455,11 @@
       "d": "2026-12-10",
       "ok": false,
       "ms": 105
+    },
+    {
+      "d": "2026-12-11",
+      "ok": false,
+      "ms": 104
     }
   ],
   "openrouter/dots-studio/dots-3-note-preview:free": [
@@ -1856,11 +1856,6 @@
   ],
   "onomeo/glm-5.2": [
     {
-      "d": "2026-11-26",
-      "ok": false,
-      "ms": 343
-    },
-    {
       "d": "2026-11-27",
       "ok": true,
       "ms": 1258
@@ -1924,14 +1919,14 @@
       "d": "2026-12-10",
       "ok": false,
       "ms": 85
+    },
+    {
+      "d": "2026-12-11",
+      "ok": false,
+      "ms": 117
     }
   ],
   "onomeo/gpt-oss-20b": [
-    {
-      "d": "2026-11-26",
-      "ok": false,
-      "ms": 174
-    },
     {
       "d": "2026-11-27",
       "ok": true,
@@ -1996,6 +1991,11 @@
       "d": "2026-12-10",
       "ok": false,
       "ms": 114
+    },
+    {
+      "d": "2026-12-11",
+      "ok": false,
+      "ms": 148
     }
   ],
   "openrouter/thinkingmachines/inkling:free": [
@@ -2011,11 +2011,6 @@
     }
   ],
   "openrouter/nvidia/nemotron-3.5-super-vl:free": [
-    {
-      "d": "2026-11-22",
-      "ok": false,
-      "ms": 17
-    },
     {
       "d": "2026-11-23",
       "ok": false,
@@ -2080,6 +2075,11 @@
       "d": "2026-12-10",
       "ok": false,
       "ms": 22
+    },
+    {
+      "d": "2026-12-11",
+      "ok": false,
+      "ms": 28
     }
   ],
   "openrouter/xingchen-agi/xing4.0-29b-a4b:free": [
@@ -2245,11 +2245,6 @@
   ],
   "openrouter/liquid/lfm-3-1.7b:free": [
     {
-      "d": "2026-11-26",
-      "ok": false,
-      "ms": 13
-    },
-    {
       "d": "2026-11-27",
       "ok": false,
       "ms": 15
@@ -2313,6 +2308,11 @@
       "d": "2026-12-10",
       "ok": false,
       "ms": 48
+    },
+    {
+      "d": "2026-12-11",
+      "ok": false,
+      "ms": 31
     }
   ],
   "openrouter/thinkingmachines/inkling-2-small:free": [
@@ -2628,6 +2628,11 @@
       "d": "2026-12-10",
       "ok": false,
       "ms": 27
+    },
+    {
+      "d": "2026-12-11",
+      "ok": false,
+      "ms": 31
     }
   ],
   "openrouter/recursive/flint-v1.1:free": [
@@ -2670,6 +2675,11 @@
       "d": "2026-12-10",
       "ok": false,
       "ms": 53
+    },
+    {
+      "d": "2026-12-11",
+      "ok": false,
+      "ms": 29
     }
   ],
   "openrouter/~recursive/flint-latest:free": [
@@ -2707,6 +2717,11 @@
       "d": "2026-12-10",
       "ok": false,
       "ms": 350
+    },
+    {
+      "d": "2026-12-11",
+      "ok": false,
+      "ms": 54
     }
   ],
   "openrouter/meta/muse-ember-1.1:free": [
@@ -2719,6 +2734,11 @@
       "d": "2026-12-10",
       "ok": false,
       "ms": 149
+    },
+    {
+      "d": "2026-12-11",
+      "ok": false,
+      "ms": 70
     }
   ]
 }
