@@ -7,29 +7,29 @@ Free LLM API tiers change every week: models appear, get renamed, start returnin
 ## Today
 
 <!-- radar:start -->
-Last run: 2026-12-16 13:27 UTC. 4 of 20 models answered.
+Last run: 2026-12-17 08:26 UTC. 4 of 20 models answered.
 
 | Provider | Model | Latest | Time | Last 7 runs |
 | --- | --- | --- | ---: | ---: |
-| OpenRouter | `liquid/lfm-3-1.7b:free` | failed (HTTP 401) | — | 0/7 |
-| OpenRouter | `nvidia/nemotron-3.5-super-vl:free` | failed (HTTP 401) | — | 0/7 |
 | OpenRouter | `recursive/flint-v1.1:free` | failed (HTTP 401) | — | 0/7 |
 | OpenRouter | `scaledown/toolcall:free` | failed (HTTP 401) | — | 0/7 |
+| OpenRouter | `nvidia/nemotron-3.5-super-vl:free` | failed (HTTP 401) | — | 0/7 |
+| OpenRouter | `liquid/lfm-3-1.7b:free` | failed (HTTP 401) | — | 0/7 |
 | OpenRouter | `~recursive/flint-latest:free` | failed (HTTP 401) | — | 0/7 |
-| OpenRouter | `scaledown/toolcall-fast:free` | failed (HTTP 401) | — | 0/2 |
-| Google Gemini API | `gemini-3.1-flash-lite` | answered | 8.8s | 6/7 |
+| OpenRouter | `scaledown/toolcall-fast:free` | failed (HTTP 401) | — | 0/3 |
+| Google Gemini API | `gemini-3.1-flash-lite` | answered | 1.9s | 7/7 |
 | Google Gemini API | `gemini-3-flash-preview` | failed (empty reply) | — | 0/7 |
 | Mistral | `codestral-2508` | answered | 0.3s | 7/7 |
-| Mistral | `ministral-3b-latest` | answered | 0.4s | 7/7 |
+| Mistral | `ministral-3b-latest` | answered | 0.3s | 7/7 |
 | Mistral | `ministral-8b-latest` | answered | 0.4s | 7/7 |
-| Cloudflare Workers AI | `@cf/qwen/qwen2.5-coder-32b-instruct` | failed (HTTP 401) | — | 0/7 |
 | Cloudflare Workers AI | `@cf/meta/llama-4-scout-17b-16e-instruct` | failed (HTTP 401) | — | 0/7 |
+| Cloudflare Workers AI | `@cf/qwen/qwen2.5-coder-32b-instruct` | failed (HTTP 401) | — | 0/7 |
 | Cloudflare Workers AI | `@cf/openai/gpt-oss-120b` | failed (HTTP 401) | — | 0/7 |
 | NVIDIA NIM | `nvidia/nemotron-3.5-lightning-30b-a3b` | failed (HTTP 403) | — | 0/7 |
-| onomeo | `gpt-oss-20b` | failed (HTTP 404) | — | 0/7 |
+| onomeo | `gemini-3.1-flash-lite` | failed (HTTP 404) | — | 0/7 |
 | onomeo | `glm-5.2` | failed (HTTP 404) | — | 0/7 |
 | onomeo | `codestral-latest` | failed (HTTP 404) | — | 0/7 |
-| onomeo | `gemini-3.1-flash-lite` | failed (HTTP 404) | — | 0/7 |
+| onomeo | `gpt-oss-20b` | failed (HTTP 404) | — | 0/7 |
 | onomeo | `deepseek-v4-flash` | failed (HTTP 404) | — | 0/7 |
 <!-- radar:end -->
 
