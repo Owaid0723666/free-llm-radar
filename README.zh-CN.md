@@ -7,23 +7,23 @@
 ## 今天
 
 <!-- radar:start -->
-最近一次：2026-12-25 08:59 UTC。20 个模型里 4 个能用。
+最近一次：2026-12-26 08:38 UTC。20 个模型里 4 个能用。
 
 | 服务商 | 模型 | 最近一次 | 用时 | 最近 7 次 |
 | --- | --- | --- | ---: | ---: |
-| OpenRouter | `liquid/lfm-3-1.7b:free` | 失败 (HTTP 401) | — | 0/7 |
 | OpenRouter | `particle-ai/particle-1:free` | 失败 (HTTP 401) | — | 0/7 |
-| OpenRouter | `scaledown/toolcall:free` | 失败 (HTTP 401) | — | 0/7 |
+| OpenRouter | `prime-intellect/intellect-4:free` | 失败 (HTTP 401) | — | 0/7 |
+| OpenRouter | `liquid/lfm-3-1.7b:free` | 失败 (HTTP 401) | — | 0/7 |
 | OpenRouter | `recursive/flint-v1.1:free` | 失败 (HTTP 401) | — | 0/7 |
 | OpenRouter | `~recursive/flint-latest:free` | 失败 (HTTP 401) | — | 0/7 |
-| OpenRouter | `prime-intellect/intellect-4:free` | 失败 (HTTP 401) | — | 0/7 |
-| Google Gemini API | `gemini-3.1-flash-lite` | 能用 | 0.6s | 6/7 |
+| OpenRouter | `scaledown/toolcall:free` | 失败 (HTTP 401) | — | 0/7 |
+| Google Gemini API | `gemini-3.1-flash-lite` | 能用 | 0.3s | 6/7 |
 | Google Gemini API | `gemini-3-flash-preview` | 失败 (empty reply) | — | 0/7 |
-| Mistral | `codestral-2508` | 能用 | 0.3s | 7/7 |
 | Mistral | `ministral-8b-latest` | 能用 | 0.3s | 7/7 |
+| Mistral | `codestral-2508` | 能用 | 0.3s | 7/7 |
 | Mistral | `ministral-3b-latest` | 能用 | 0.3s | 7/7 |
-| Cloudflare Workers AI | `@cf/meta/llama-4-scout-17b-16e-instruct` | 失败 (HTTP 401) | — | 0/7 |
 | Cloudflare Workers AI | `@cf/qwen/qwen2.5-coder-32b-instruct` | 失败 (HTTP 401) | — | 0/7 |
+| Cloudflare Workers AI | `@cf/meta/llama-4-scout-17b-16e-instruct` | 失败 (HTTP 401) | — | 0/7 |
 | Cloudflare Workers AI | `@cf/openai/gpt-oss-120b` | 失败 (HTTP 401) | — | 0/7 |
 | NVIDIA NIM | `nvidia/nemotron-3.5-lightning-30b-a3b` | 失败 (HTTP 403) | — | 0/7 |
 | onomeo | `codestral-latest` | 失败 (HTTP 404) | — | 0/7 |
